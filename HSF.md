@@ -16,7 +16,7 @@ The magic number for HSF files is `HSF` followed by a version string. In Mario P
 | Offset |  Length  |   Name   | Value |
 |--------|----------|----------|-------|
 |  0x00  |     3    | Magic    | "HSF" |
-|  0x03  |     4    | Version  | "V037" (Mario Part 5) |
+|  0x03  |     4    | Version  | "V037" (Mario Party 5) |
 |  0x07  |     1    | Padding  | 0     |
 
 ## Offsets
