@@ -20,6 +20,22 @@ Each space contains a variety of data, including a transform (position/rotation/
 |  0x2A  |   2    | Link count |
 |  0x2C  |   2 * link count | Link indices |
 
+## Space types
+
+### Mario Party 5
+
+| Type | Name |
+|------|------|
+|  0   | Invisible |
+|  1   | Blue |
+|  2   | Red  |
+|  3   | Bowser |
+|  4   | Event space |
+|  5   | Star space |
+|  6   | Invisible (Map shows event space) |
+|  7   | VS space |
+|  8   | DK space |
+
 ## Links
 
 Spaces are linked together by indices. If a space only has one link, the games will automatically move a character to the space pointed to by the link. If there are more links, the games will display arrows to allow the user to select which path to take.
