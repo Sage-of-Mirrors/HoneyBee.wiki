@@ -13,11 +13,11 @@ HSF files begin with a header that is 176/0xB0 long. It contains the magic numbe
 
 The magic number for HSF files is `HSF` followed by a version string. In Mario Party 5, this is `V037`. Therefore, the complete magic for Mario Party 5 HSF files is `HSFV037`. Note that the magic has one byte of padding (a zero) to pad it to 8 bytes.
 
-| Offset |  Name   | Value |
-|--------|---------|-------|
-|  0x00  |  Magic  | "HSF" |
-|  0x03  |  Version| "V037" (Mario Part 5) |
-|  0x07  |  Padding| 0     |
+| Offset |  Length  |   Name   | Value |
+|--------|----------|----------|-------|
+|  0x00  |     3    | Magic    | "HSF" |
+|  0x03  |     4    | Version  | "V037" (Mario Part 5) |
+|  0x07  |     1    | Padding  | 0     |
 
 ## Offsets
 
