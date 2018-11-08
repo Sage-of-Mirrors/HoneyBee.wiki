@@ -1,9 +1,9 @@
 **HSF** files contain model data for characters, items, and boards. They include vertex data, textures, and likely a hierarchy.
 
 **Contents**
-* Header
-  * Magic Number
-  * Offsets
+* [Header](https://github.com/Sage-of-Mirrors/HoneyBee/wiki/HSF#header)
+  * [Magic Number](https://github.com/Sage-of-Mirrors/HoneyBee/wiki/HSF#magic-number)
+  * [Offsets](https://github.com/Sage-of-Mirrors/HoneyBee/wiki/HSF#offsets)
 
 # Header
 
