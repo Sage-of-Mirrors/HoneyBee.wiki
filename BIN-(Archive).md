@@ -9,11 +9,11 @@ The header consists of two parts: the number of files contained in the archive, 
 |  0x00 |   4                | File count |
 |  0x04 |   4 * File count   | File Data Offsets |
 
-# File Data
+# File Metadata
 
-File data consists of three parts: the length of the file data, a bitfield representing flags, and the file data proper.
+File metadata consists of three parts: the length of the file, a bitfield containing flags, and the file data proper.
 
-When a file is compressed, the length field describes the length of the file data when it is uncompressed.
+When a file is compressed, the length field describes the length of the file when it is uncompressed.
 
 | Offset |       Length       |    Name     |
 |--------|--------------------|-------------|
