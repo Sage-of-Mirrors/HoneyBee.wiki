@@ -2,7 +2,7 @@ Some **BIN** files are simple archives containing other files. They consist of a
 
 # Header
 
-The header consists of two parts: the number of files contained in the archive, and the offset of each file within it. The offset is relative to the start of the archive.
+The header consists of two parts: the number of files contained in the archive and the offset of each file within it. The offset is relative to the start of the archive.
 
 | Offset|       Length       |    Name    |
 |-------|--------------------|------------|
