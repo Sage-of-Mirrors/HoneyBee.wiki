@@ -28,10 +28,10 @@ The magic number for HSF files is `HSF` followed by a version string. In Mario P
 |  0x10  |   A    |
 |  0x18  |   A    |
 |  0x20  |   A    |
-|  0x28  |   A    |
+|  0x28  |   Position data    |
 |  0x30  |   A    |
 |  0x38  |   A    |
-|  0x40  |   A    |
+|  0x40  |   Primitive data    |
 |  0x48  |   A    |
 |  0x50  |   A    |
 |  0x58  |   A    |
