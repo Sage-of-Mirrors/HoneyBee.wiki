@@ -27,11 +27,11 @@ The magic number for HSF files is `HSF` followed by a version string. In Mario P
 |  0x08  |   A    |
 |  0x10  |   A    |
 |  0x18  |   A    |
-|  0x20  |   A    |
-|  0x28  |   Position data    |
-|  0x30  |   A    |
-|  0x38  |   A    |
-|  0x40  |   Primitive data    |
+|  0x20  |   Position data    |
+|  0x28  |   Color 0 Data    |
+|  0x30  |   Tex Coord 0 data    |
+|  0x38  |   Primitive data    |
+|  0x40  |   A    |
 |  0x48  |   A    |
 |  0x50  |   A    |
 |  0x58  |   A    |
@@ -43,4 +43,4 @@ The magic number for HSF files is `HSF` followed by a version string. In Mario P
 |  0x88  |   A    |
 |  0x90  |   A    |
 |  0x98  |   A    |
-|  0xA0  |   A    |
+|  0xA0  |   String table    |
